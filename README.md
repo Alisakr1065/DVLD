@@ -61,11 +61,6 @@ This project combines everything I learned across the first 19 courses of the Pr
 
 ---
 
-## 📷 Screenshots
-(Add here 2–3 screenshots of the UI, e.g. Login Form, Dashboard, License Management)
-
----
-
 ## 📬 Feedback
 I’d love to hear your thoughts, suggestions, and feedback on this project!  
 
