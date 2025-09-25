@@ -41,7 +41,7 @@ Each workflow (applications, tests, licensing) is mapped into a dedicated form t
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/DVLD-Management-System.git
+   git clone https://github.com/Alisakr1065/DVLD
    ```
 2. Open `DVLD.sln` in **Visual Studio**.
 3. Restore NuGet packages if required.
